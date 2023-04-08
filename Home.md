@@ -1,2 +1,2 @@
-# Welcome to the in-season wiki!
+# Welcome to the in-season fruits and veggies wiki!
 
